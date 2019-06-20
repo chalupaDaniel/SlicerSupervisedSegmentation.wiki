@@ -12,9 +12,10 @@ Use the image selector to add images loaded by 3D Slicer or images from the hard
 
 Beware of using very large Shark's Random Forests, the classifier export creates a massive file and might crash.
 
-To speed things up, you can select a subset of the slices. The subset is constant throughout all the image files right now. If more precision is required, manually cut the images.
+The user can select a subset of the slices to speed things up. The subset is constant throughout all the image files right now. If more precision is required, manually cut the images.
 
 ![Training](https://docs.google.com/uc?id=1Jegr46jIRPKddDwwUETp6WFJgYwmxrEF)
 ## Classifying
+Import a previously trained classifier to star a classification task. All the settings like feature vector dimensionality and various preprocessing settings are automatically loaded. Again, to speed things up you can select a subset of the slices.
 
 ![Classifying](https://docs.google.com/uc?id=1SotrSf_XJY1gZmPrl9Ln6E5eb0wwYEaO)
