@@ -8,6 +8,11 @@ There are two modes the extension operates in. During training the user selects 
 
 ![Workflow](https://docs.google.com/uc?id=1LTFXprXyrXYiPV4TKp54geBRcq7_Z-6I)
 ## Training
+Use the image selector to add images loaded by 3D Slicer or images from the hard drive. Every image set corresponds to one dimension of the training feature vector. There is the ability to select a preprocessing algorithm, but you can use already preprocessed images by any other software. You can add more dimensionality to the feature vector by clicking "Add more parametric images". Lastly add the truth images (labels). Then, select the desired classifier and either set the parameters or click "Set automatically" to perform a grid search with the desired limits. The results of the grid search are saved to a csv file. If a binary classifier (like SVM) is used, you need to select the value that is regarded as a positive sample via "Binary classification label" setting.
+
+Beware of using very large Shark's Random Forests, the classifier export creates a massive file and might crash.
+
+To speed things up, you can select a subset of the slices. The subset is constant throughout all the image files right now. If more precision is required, manually cut the images.
 
 ![Training](https://docs.google.com/uc?id=1Jegr46jIRPKddDwwUETp6WFJgYwmxrEF)
 ## Classifying
